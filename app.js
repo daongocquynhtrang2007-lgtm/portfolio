@@ -109,8 +109,8 @@
      CHARACTER PORTRAIT SWITCHER
   --------------------------------------------------------- */
   const portraits = [
-    { src: "assets/portrait-night.jpg", label: "NIGHT EDITION" },
-    { src: "assets/portrait-cafe.jpg", label: "DAYLIGHT EDITION" }
+    { src: "portrait-night.jpg", label: "NIGHT EDITION" },
+    { src: "portrait-cafe.jpg", label: "DAYLIGHT EDITION" }
   ];
   let portraitIdx = 0;
 
@@ -178,7 +178,7 @@
         </div>
         <div class="modal-gallery">
           <figure class="modal-figure">
-            <img src="assets/cert-hsg-11.jpg" alt="Giấy chứng nhận Giải Ba HSG Tiếng Anh Cụm THPT Gia Lâm Long Biên" />
+            <img src="cert-hsg-11.jpg" alt="Giấy chứng nhận Giải Ba HSG Tiếng Anh Cụm THPT Gia Lâm Long Biên" />
             <figcaption>Giải Ba HSG môn Tiếng Anh — Cụm trường THPT Gia Lâm – Long Biên (2023–2024)</figcaption>
           </figure>
         </div>
@@ -188,20 +188,20 @@
       kicker: "MISSION 03 // BẢN SCAN CHỨNG NHẬN",
       title: "Thành tích Olympic & Học sinh giỏi Tiếng Anh (2017–2024)",
       render: () => buildGalleryHtml([
-        { src: "assets/cert-ioe.jpg", caption: "Huy chương Đồng khối 9 cấp Quốc gia — Olympic Tiếng Anh trên Internet (IOE 2021–2022)" },
-        { src: "assets/cert-hsg-11.jpg", caption: "Giải Ba HSG môn Tiếng Anh — Cụm THPT Gia Lâm – Long Biên (2023–2024)" },
-        { src: "assets/cert-olympic-10.jpg", caption: "Giải Nhì môn Tiếng Anh — Olympic Cụm THPT Gia Lâm – Long Biên (2022–2023)" },
-        { src: "assets/cert-hsg-9.jpg", caption: "Giải Nhì HSG Tiếng Anh lớp 9 cấp huyện Gia Lâm (2021–2022)" },
-        { src: "assets/cert-hsg-8.jpg", caption: "Giải Nhì Olympic Tiếng Anh lớp 8 cấp huyện Gia Lâm (2020–2021)" },
-        { src: "assets/cert-olympic-5.jpg", caption: "Giải Khuyến khích Olympic Tiếng Anh lớp 5 cấp huyện (2017–2018)" }
+        { src: "cert-ioe.jpg", caption: "Huy chương Đồng khối 9 cấp Quốc gia — Olympic Tiếng Anh trên Internet (IOE 2021–2022)" },
+        { src: "cert-hsg-11.jpg", caption: "Giải Ba HSG môn Tiếng Anh — Cụm THPT Gia Lâm – Long Biên (2023–2024)" },
+        { src: "cert-olympic-10.jpg", caption: "Giải Nhì môn Tiếng Anh — Olympic Cụm THPT Gia Lâm – Long Biên (2022–2023)" },
+        { src: "cert-hsg-9.jpg", caption: "Giải Nhì HSG Tiếng Anh lớp 9 cấp huyện Gia Lâm (2021–2022)" },
+        { src: "cert-hsg-8.jpg", caption: "Giải Nhì Olympic Tiếng Anh lớp 8 cấp huyện Gia Lâm (2020–2021)" },
+        { src: "cert-olympic-5.jpg", caption: "Giải Khuyến khích Olympic Tiếng Anh lớp 5 cấp huyện (2017–2018)" }
       ])
     },
     asmo: {
       kicker: "MISSION 04 // ASMO OLYMPIAD 2019",
       title: "ASMO Science (Gold Award) & ASMO English (Bronze Award)",
       render: () => buildGalleryHtml([
-        { src: "assets/cert-asmo-science.jpg", caption: "Gold Award – State Level — ASMO Science Olympiad 2019" },
-        { src: "assets/cert-asmo-english.jpg", caption: "Bronze Award – State Level — ASMO English Olympiad 2019" }
+        { src: "cert-asmo-science.jpg", caption: "Gold Award – State Level — ASMO Science Olympiad 2019" },
+        { src: "cert-asmo-english.jpg", caption: "Bronze Award – State Level — ASMO English Olympiad 2019" }
       ])
     },
     stars: {
