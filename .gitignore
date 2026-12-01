@@ -1,0 +1,8 @@
+# Ignore original unredacted CV (contains phone number) and raw uncropped images
+CV_Gia_Su_Dao_Ngoc_Quynh_Trang_Co_Anh.pdf
+178694780*.jpg
+179614485*.jpg
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
